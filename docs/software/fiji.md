@@ -5,7 +5,11 @@ software with community  [plugins](https://imagej.net/list-of-extensions) for sc
 The RFI [fiji-mobie](https://quay.io/repository/rosalindfranklininstitute/fiji-mobie) container
 includes the [MoBIE](https://mobie.github.io/) (Multimodal Big Image Data Exploration) plugin
 designed for sharing and interactively browsing large, multi-modal images and
-associated tabular data.
+associated tabular data. The
+[BigVolumeBrowser](https://github.com/UU-cellbiology/bigvolumebrowser) is
+included for use with MoBIE, as well as [MorphoLibJ](https://imagej.net/plugins/morpholibj)
+for morphology methods and plugins provided by the
+[INRA-IPJB Modeling and Digital Imaging lab](https://ijpb.versailles.inrae.fr/en/research-teams/modeling-and-digital-imaging/presentation).
 
 ## Using Fiji and MoBIE
 **Prerequisites**:
@@ -29,8 +33,6 @@ docker run \
   --device=/dev/dri:/dev/dri \
   quay.io/rosalindfranklininstitute/fiji-mobie
 ```
-<!--The first time you run either command there will be a brief wait whilst the
-container downloads.-->
 In each case, if you want to access files outside of the default directories
 made available by Apptainer or Docker, add `--bind /path/to/files:/mnt` (Apptainer) or
 `-v /path/to/files:/mnt` (Docker). Replace `/path/to/files` with
@@ -110,13 +112,12 @@ on the container GitHub repository. Please share as much information
 as you can regarding your host system (e.g., operating system, container runtime),
 the commands you are trying to run as well as any error messages.
 
-## Version and license information
-The container currently has
+## License information
 
-- Fiji 2.16.1 (ImageJ2 2.16.0/1.54p)
-- MoBIE 4.0.3
-
-The container is distributed under an [Apache 2.0 License](https://github.com/rosalindfranklininstitute/fiji-mobie?tab=Apache-2.0-1-ov-file).
+The container image and Fiji are distributed under a GNU General Public License
+v3. ImageJ2 core and MoBIE are licensed under BSD-2-Clause license, and
+MorphoLibJ under a GNU General Public License. Other bundled components may have
+different licenses; see `/opt/Fiji/licenses`.
 If you are using this software in your work, consider giving attribution to
 the Fiji[^3] and MoBIE[^4] publications.
 
@@ -129,3 +130,5 @@ the Fiji[^3] and MoBIE[^4] publications.
 
 - [Fiji Website](https://fiji.sc/) and [Community Forums](https://forum.image.sc/tag/fiji)
 - [MoBIE Tutorials](https://mobie.github.io/)
+- [BigVolumeBrowser](https://github.com/UU-cellbiology/bigvolumebrowser)
+- [MorphoLibJ](https://imagej.net/plugins/morpholibj)
