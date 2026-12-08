@@ -33,13 +33,12 @@ hardware or macOS may not be able to utilise GPU processing.
 ## Deployed software
 Containers have been created for the following software:
 
-- [Napari with Clemreg and Empanada Plugins](../software/napari.md)
 - [Fiji with MoBie](../software/fiji.md)
+- [ilastik](../software/ilastik.md)
 - [IMOD](../software/imod.md)
-- [MIB2](../software/mib2.md)
-
-This documentation currently covers the Napari container, with
-details of the others to be added in future updates.
+- [MIB](../software/mib.md)
+- [Napari with Clemreg and Empanada Plugins](../software/napari.md)
+- [Volume Segmantics](../software/volume-segmantics.md)
 
 !!! info
     This documentation is released under a Creative Commons Attribution-Share
